@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+backend/venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.db
+*.sqlite
+*.sqlite3
+live_jobs_cache.json
+.vscode/
+.idea/
+*.log
+backend\__pycache__
+backend\venv
